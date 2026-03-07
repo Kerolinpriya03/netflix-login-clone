@@ -34,9 +34,9 @@ export default function Login() {
       setLoading(true);
 
       const res = await axios.post(
-        "http://localhost:5000/api/login",
-        form
-      );
+  "https://netflix-login-clone-b7ve.onrender.com/api/login",
+  form
+);
 
       setLoading(false);
 
